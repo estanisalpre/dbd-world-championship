@@ -1,0 +1,6 @@
+@DbdWorldChampionship_HostAddress = http://localhost:3000
+
+GET {{DbdWorldChampionship_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
